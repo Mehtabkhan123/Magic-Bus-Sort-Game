@@ -1,0 +1,20 @@
+{
+  "levelNumber": 2,
+  "title": "Alchemist's Rush",
+  "trayCapacity": 5,
+  "carriageCapacity": 3,
+  "parMoves": 15,
+  "carriages": [
+    "azure",
+    "emerald",
+    "crimson",
+    "violet",
+    "amber"
+  ],
+  "lanes": [
+    ["azure", "crimson", "violet", "amber"],
+    ["emerald", "azure", "amber", "crimson"],
+    ["azure", "violet", "emerald", "amber"],
+    ["crimson", "emerald", "violet"]
+  ]
+}

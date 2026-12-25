@@ -1,0 +1,19 @@
+{
+  "levelNumber": 1,
+  "title": "Potion Express",
+  "trayCapacity": 5,
+  "carriageCapacity": 3,
+  "parMoves": 12,
+  "carriages": [
+    "crimson",
+    "azure",
+    "emerald",
+    "amber"
+  ],
+  "lanes": [
+    ["crimson", "azure", "amber"],
+    ["azure", "crimson", "emerald"],
+    ["crimson", "emerald", "azure"],
+    ["amber", "emerald", "amber"]
+  ]
+}
